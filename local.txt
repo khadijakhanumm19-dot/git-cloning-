@@ -1,0 +1,2 @@
+fetch and rebase 
+fetch = u cloned a project, later another can make changes 
